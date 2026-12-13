@@ -2,7 +2,7 @@
 
 CS3081 Artificial Intelligence, Effat University — Fall 2026
 
-**Member:** Your Name (Your Student ID)
+**Member:** Rawad Osabi (S24109230)
 
 **Run knights.py:** `python knights.py` (from this folder, next to `logic.py`).
 
